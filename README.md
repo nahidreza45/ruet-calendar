@@ -1,12 +1,12 @@
-# RUET Interactive Academic Calendar 2026
+# RUET Interactive Academic Calendar (2026–2027)
 
-A fully responsive web-based application that digitizes the printed annual academic calendar of Rajshahi University of Engineering & Technology (RUET).
+A fully responsive web-based application that digitizes the annual academic calendar of Rajshahi University of Engineering & Technology (RUET), covering the official 2026 calendar and tentative 2027 dates (based on the Bangladesh Government 2027 holiday gazette and RUET's vacation schedule).
 
 **Live Demo:** https://nahidreza45.github.io/ruet-calendar/
 
 ## Features
 
-- **Interactive 2026 Calendar:** Saturday-start weekly grid highlighting RUET official holidays, Thursday–Friday weekly off days, past holiday fading, and interactive tooltips.
+- **Interactive 2026–2027 Calendar:** Saturday-start weekly grid highlighting official 2026 and tentative 2027 holidays, Thursday–Friday weekly off days, past holiday fading, and interactive tooltips.
 - **Live Today Bar:** Displays today's Gregorian, official Bangladesh Revised Bengali (Bangla Academy), and Hijri dates with automatic local fallback.
 - **Bilingual Support (EN / বাংলা):** Switch smoothly between English and Bengali holiday listings with persisted preference.
 - **Light & Dark Mode:** Opens in light mode by default, with a manual dark mode toggle that remembers your preference.

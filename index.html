@@ -4,19 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RUET Academic Calendar 2026 | রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়</title>
+    <title>RUET Academic Calendar 2026–2027 | রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়</title>
     <meta name="description"
-        content="Official Academic Calendar 2026 for Rajshahi University of Engineering & Technology (RUET). View holidays, weekly off days, and important dates.">
-    <meta property="og:title" content="RUET Academic Calendar 2026">
+        content="Interactive Academic Calendar (2026–2027) for Rajshahi University of Engineering & Technology (RUET). View holidays, weekly off days, and important dates.">
+    <meta property="og:title" content="RUET Academic Calendar 2026–2027">
     <meta property="og:description"
-        content="Official Academic Calendar 2026 for Rajshahi University of Engineering & Technology (RUET).">
+        content="Interactive Academic Calendar (2026–2027) for Rajshahi University of Engineering & Technology (RUET).">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nahidreza45.github.io/ruet-calendar/">
     <meta property="og:image" content="https://nahidreza45.github.io/ruet-calendar/ruet-logo.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="RUET Academic Calendar 2026">
+    <meta name="twitter:title" content="RUET Academic Calendar 2026–2027">
     <meta name="twitter:description"
-        content="Official Academic Calendar 2026 for Rajshahi University of Engineering & Technology (RUET).">
+        content="Interactive Academic Calendar (2026–2027) for Rajshahi University of Engineering & Technology (RUET).">
     <meta name="twitter:image" content="https://nahidreza45.github.io/ruet-calendar/ruet-logo.png">
     <meta name="theme-color" content="#047857">
     <link rel="icon" type="image/png" href="ruet-logo.png">
@@ -961,6 +961,7 @@
             padding-top: 0.5rem;
             border-top: 1px dashed var(--border);
             font-size: 0.75rem;
+            line-height: 1.45;
             color: var(--text-muted);
             text-align: right;
             flex-shrink: 0;
@@ -1672,7 +1673,7 @@
             <!-- Footer Credit -->
             <div class="sidebar-credit">
                 <p class="credit-text">Developed by <strong>Nahid Reza</strong>, ECE '23</p>
-                <p class="credit-text">&copy; RUET 2026</p>
+                <p class="credit-text">&copy; RUET 2026–2027</p>
             </div>
         </nav>
     </header>
@@ -1929,8 +1930,9 @@
             }
         };
 
-        // ===== HOLIDAY DATA (RUET 2026) =====
+        // ===== HOLIDAY DATA (RUET 2026 Official + 2027 Tentative Approximation) =====
         const holidaysData = [
+            // --- 2026 (Official RUET Academic Calendar) ---
             { start: '2026-01-17', end: '2026-01-17', nameEn: 'Shab-e-Meraj', nameBn: 'শব-ই-মিরাজ', lunar: true },
             { start: '2026-01-23', end: '2026-01-23', nameEn: 'Saraswati Puja', nameBn: 'শ্রী শ্রী সরস্বতী পূজা' },
             { start: '2026-02-04', end: '2026-02-04', nameEn: 'Shab-e-Barat', nameBn: 'শব-ই-বরাত', lunar: true },
@@ -1956,7 +1958,36 @@
             { start: '2026-12-14', end: '2026-12-14', nameEn: 'Martyred Intellectuals Day', nameBn: 'শহিদ বুদ্ধিজীবী দিবস' },
             { start: '2026-12-16', end: '2026-12-16', nameEn: 'Victory Day', nameBn: 'বিজয় দিবস' },
             { start: '2026-12-19', end: '2026-12-23', nameEn: 'Winter Vacation', nameBn: 'শীতকালীন ছুটি' },
-            { start: '2026-12-25', end: '2026-12-25', nameEn: 'Christmas Day', nameBn: 'বড়দিন' }
+            { start: '2026-12-25', end: '2026-12-25', nameEn: 'Christmas Day', nameBn: 'বড়দিন' },
+
+            // --- 2027 (Tentative: BD Govt 2027 Gazette + RUET 2026 Vacation Pattern) ---
+            { start: '2027-01-06', end: '2027-01-06', nameEn: 'Shab-e-Meraj', nameBn: 'শব-ই-মিরাজ', lunar: true },
+            { start: '2027-01-24', end: '2027-01-24', nameEn: 'Shab-e-Barat', nameBn: 'শব-ই-বরাত', lunar: true },
+            { start: '2027-02-08', end: '2027-03-09', nameEn: 'Ramadan Vacation', nameBn: 'পবিত্র রমজানের অবকাশ', lunar: true },
+            { start: '2027-02-11', end: '2027-02-11', nameEn: 'Saraswati Puja', nameBn: 'শ্রী শ্রী সরস্বতী পূজা' },
+            { start: '2027-02-21', end: '2027-02-21', nameEn: 'Shaheed Day & Int. Mother Language Day', nameBn: 'শহিদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস' },
+            { start: '2027-03-05', end: '2027-03-05', nameEn: 'Jumatul Bida', nameBn: 'জুমাতুল বিদা', lunar: true },
+            { start: '2027-03-06', end: '2027-03-17', nameEn: 'Eid-ul-Fitr', nameBn: 'ঈদ-উল-ফিতর', lunar: true },
+            { start: '2027-03-07', end: '2027-03-07', nameEn: 'Shab-e-Qadr', nameBn: 'শব-ই-কদর', lunar: true },
+            { start: '2027-03-26', end: '2027-03-26', nameEn: 'Independence Day', nameBn: 'স্বাধীনতা ও জাতীয় দিবস' },
+            { start: '2027-04-14', end: '2027-04-14', nameEn: 'Bengali New Year', nameBn: 'বাংলা নববর্ষ' },
+            { start: '2027-05-01', end: '2027-05-01', nameEn: 'May Day', nameBn: 'মে দিবস' },
+            { start: '2027-05-10', end: '2027-05-14', nameEn: 'Summer Vacation', nameBn: 'গ্রীষ্মকালীন ছুটি' },
+            { start: '2027-05-15', end: '2027-05-23', nameEn: 'Eid-ul-Adha', nameBn: 'ঈদ-উল-আযহা', lunar: true },
+            { start: '2027-05-20', end: '2027-05-20', nameEn: 'Buddha Purnima', nameBn: 'বুদ্ধ পূর্ণিমা' },
+            { start: '2027-06-16', end: '2027-06-16', nameEn: 'Ashura', nameBn: 'মুহাররম (আশুরা)', lunar: true },
+            { start: '2027-07-28', end: '2027-07-28', nameEn: 'Akheri Chahar Somba', nameBn: 'আখেরী চাহার সোম্বা', lunar: true },
+            { start: '2027-08-05', end: '2027-08-05', nameEn: 'July Mass Uprising Day', nameBn: 'জুলাই গণঅভ্যুত্থান দিবস' },
+            { start: '2027-08-15', end: '2027-08-15', nameEn: 'Eid-e-Miladunnabi', nameBn: 'ঈদ-ই-মিলাদুন্নবী', lunar: true },
+            { start: '2027-08-25', end: '2027-08-25', nameEn: 'Janmashtami', nameBn: 'জন্মাষ্টমী' },
+            { start: '2027-09-01', end: '2027-09-01', nameEn: 'University Day', nameBn: 'বিশ্ববিদ্যালয় দিবস' },
+            { start: '2027-09-13', end: '2027-09-13', nameEn: 'Fateha-e-Yazdaham', nameBn: 'ফাতেহা-ই-ইয়াজদাহম', lunar: true },
+            { start: '2027-10-06', end: '2027-10-10', nameEn: 'Durga Puja', nameBn: 'দুর্গা পূজা' },
+            { start: '2027-12-14', end: '2027-12-14', nameEn: 'Martyred Intellectuals Day', nameBn: 'শহিদ বুদ্ধিজীবী দিবস' },
+            { start: '2027-12-16', end: '2027-12-16', nameEn: 'Victory Day', nameBn: 'বিজয় দিবস' },
+            { start: '2027-12-18', end: '2027-12-22', nameEn: 'Winter Vacation', nameBn: 'শীতকালীন ছুটি' },
+            { start: '2027-12-25', end: '2027-12-25', nameEn: 'Christmas Day', nameBn: 'বড়দিন' },
+            { start: '2027-12-26', end: '2027-12-26', nameEn: 'Shab-e-Meraj', nameBn: 'শব-ই-মিরাজ', lunar: true }
         ];
 
         // ===== STATE =====
@@ -1972,8 +2003,11 @@
         }
         refreshSystemDate();
 
-        const currentYear = 2026;
-        let currentMonth = (systemYear === currentYear) ? systemMonth : 0;
+        const MIN_YEAR = 2026;
+        const MAX_YEAR = 2027;
+        const inSupportedRange = (systemYear >= MIN_YEAR && systemYear <= MAX_YEAR);
+        let currentYear = inSupportedRange ? systemYear : MIN_YEAR;
+        let currentMonth = inSupportedRange ? systemMonth : 0;
 
         const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
         const dayNames = ["Sat", "Sun", "Mon", "Tue", "Wed", "Thu", "Fri"];
@@ -2170,8 +2204,8 @@
             }
 
             if (document.activeElement && ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
-            if (e.key === 'ArrowLeft' && currentMonth > 0) { currentMonth--; renderCalendar(currentMonth, currentYear); }
-            if (e.key === 'ArrowRight' && currentMonth < 11) { currentMonth++; renderCalendar(currentMonth, currentYear); }
+            if (e.key === 'ArrowLeft') goPrevMonth();
+            if (e.key === 'ArrowRight') goNextMonth();
         });
 
         // ===== THEME =====
@@ -2309,9 +2343,10 @@
             // Month/year display
             monthDisplayEl.textContent = `${monthNames[month]} ${year}`;
 
-            // Today button visibility (only relevant during the calendar's active year)
+            // Today button visibility (active whenever current system date falls within 2026–2027)
             const todayBtn = document.getElementById('today-btn');
-            const showTodayBtn = (year === systemYear && month !== systemMonth);
+            const isSystemSupported = (systemYear >= MIN_YEAR && systemYear <= MAX_YEAR);
+            const showTodayBtn = isSystemSupported && (year !== systemYear || month !== systemMonth);
             todayBtn.classList.toggle('visible', showTodayBtn);
 
             // Header row (valid WAI-ARIA grid > row > columnheader)
@@ -2431,13 +2466,13 @@
                 currentRowEl.appendChild(cell);
             }
 
-            renderSidebarList(monthHolidays, month);
+            renderSidebarList(monthHolidays, month, year);
             updateNavButtons();
             updateYearProgress();
         }
 
         // ===== SIDEBAR LIST =====
-        function renderSidebarList(holidaySet, monthIndex) {
+        function renderSidebarList(holidaySet, monthIndex, year) {
             sidebarHolidaysEl.innerHTML = '';
             const sortedHolidays = holidaySet.slice().sort((a, b) => a.dayNum - b.dayNum);
             const todayStr = `${systemYear}-${String(systemMonth + 1).padStart(2, '0')}-${String(systemDay).padStart(2, '0')}`;
@@ -2507,33 +2542,68 @@
             }
 
             if (lunarFootnoteEl) {
+                lunarFootnoteEl.innerHTML = '';
+                const noteLines = [];
                 if (hasLunarHoliday) {
-                    lunarFootnoteEl.textContent = currentLang === 'bn'
+                    noteLines.push(currentLang === 'bn'
                         ? '* চাঁদ দেখার উপর নির্ভরশীল'
-                        : '* Subject to moon sighting';
+                        : '* Subject to moon sighting');
+                }
+                if (year === 2027) {
+                    noteLines.push(currentLang === 'bn'
+                        ? 'দ্রষ্টব্য: ২০২৭-এর ছুটিসমূহ সম্ভাব্য (অফিশিয়াল ক্যালেন্ডার অপ্রকাশিত)'
+                        : 'Note: 2027 dates are tentative (official calendar pending)');
+                }
+                if (noteLines.length > 0) {
                     lunarFootnoteEl.classList.toggle('bangla-text', currentLang === 'bn');
-                } else {
-                    lunarFootnoteEl.textContent = '';
+                    noteLines.forEach((line, idx) => {
+                        if (idx > 0) lunarFootnoteEl.appendChild(document.createElement('br'));
+                        lunarFootnoteEl.appendChild(document.createTextNode(line));
+                    });
                 }
             }
         }
 
         // ===== NAV BUTTONS & MOBILE SWIPE =====
+        function canGoPrev() {
+            return currentYear > MIN_YEAR || currentMonth > 0;
+        }
+        function canGoNext() {
+            return currentYear < MAX_YEAR || currentMonth < 11;
+        }
+        function goPrevMonth() {
+            if (!canGoPrev()) return;
+            if (currentMonth > 0) {
+                currentMonth--;
+            } else {
+                currentYear--;
+                currentMonth = 11;
+            }
+            renderCalendar(currentMonth, currentYear);
+        }
+        function goNextMonth() {
+            if (!canGoNext()) return;
+            if (currentMonth < 11) {
+                currentMonth++;
+            } else {
+                currentYear++;
+                currentMonth = 0;
+            }
+            renderCalendar(currentMonth, currentYear);
+        }
+
         function updateNavButtons() {
             const prevBtn = document.getElementById('prev-btn');
             const nextBtn = document.getElementById('next-btn');
-            prevBtn.disabled = (currentMonth === 0);
-            nextBtn.disabled = (currentMonth === 11);
+            prevBtn.disabled = !canGoPrev();
+            nextBtn.disabled = !canGoNext();
         }
 
-        document.getElementById('prev-btn').addEventListener('click', () => {
-            if (currentMonth > 0) { currentMonth--; renderCalendar(currentMonth, currentYear); }
-        });
-        document.getElementById('next-btn').addEventListener('click', () => {
-            if (currentMonth < 11) { currentMonth++; renderCalendar(currentMonth, currentYear); }
-        });
+        document.getElementById('prev-btn').addEventListener('click', goPrevMonth);
+        document.getElementById('next-btn').addEventListener('click', goNextMonth);
         document.getElementById('today-btn').addEventListener('click', () => {
-            if (systemYear === currentYear) {
+            if (systemYear >= MIN_YEAR && systemYear <= MAX_YEAR) {
+                currentYear = systemYear;
                 currentMonth = systemMonth;
                 renderCalendar(currentMonth, currentYear);
             }
@@ -2556,13 +2626,8 @@
                 touchStartX = 0;
                 touchStartY = 0;
                 if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5) {
-                    if (dx < 0 && currentMonth < 11) {
-                        currentMonth++;
-                        renderCalendar(currentMonth, currentYear);
-                    } else if (dx > 0 && currentMonth > 0) {
-                        currentMonth--;
-                        renderCalendar(currentMonth, currentYear);
-                    }
+                    if (dx < 0) goNextMonth();
+                    else if (dx > 0) goPrevMonth();
                 }
             }, { passive: true });
         }
@@ -2711,7 +2776,12 @@
             const nextMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 1);
             const msUntilMidnight = Math.max(1000, nextMidnight - now);
             setTimeout(() => {
+                const wasOnTodayMonth = (currentYear === systemYear && currentMonth === systemMonth);
                 refreshSystemDate();
+                if (wasOnTodayMonth && systemYear >= MIN_YEAR && systemYear <= MAX_YEAR) {
+                    currentYear = systemYear;
+                    currentMonth = systemMonth;
+                }
                 initLiveToday();
                 renderCalendar(currentMonth, currentYear);
                 scheduleMidnightRefresh();
