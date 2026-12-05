@@ -928,12 +928,6 @@
             border-left: 3px solid var(--holiday-border);
             background: var(--holiday-bg);
             border-radius: 0 6px 6px 0;
-            transition: box-shadow 0.2s, transform 0.2s;
-        }
-
-        .holiday-item.highlight-focus {
-            box-shadow: 0 0 0 2px var(--primary);
-            transform: translateX(2px);
         }
 
         .holiday-item.animate-in {
@@ -2315,26 +2309,6 @@
             }
         });
 
-        let highlightTimer = null;
-        function highlightSidebarHolidays(indices) {
-            sidebarHolidaysEl.querySelectorAll('.holiday-item.highlight-focus').forEach(el => el.classList.remove('highlight-focus'));
-            if (highlightTimer) clearTimeout(highlightTimer);
-            let firstMatch = null;
-            indices.forEach(idx => {
-                const li = sidebarHolidaysEl.querySelector(`.holiday-item[data-holiday-index="${idx}"]`);
-                if (li) {
-                    li.classList.add('highlight-focus');
-                    if (!firstMatch) firstMatch = li;
-                }
-            });
-            if (firstMatch) {
-                firstMatch.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-            }
-            highlightTimer = setTimeout(() => {
-                sidebarHolidaysEl.querySelectorAll('.holiday-item.highlight-focus').forEach(el => el.classList.remove('highlight-focus'));
-            }, 1400);
-        }
-
         // ===== CALENDAR RENDER =====
         function renderCalendar(month, year) {
             updateStaticUI();
@@ -2442,13 +2416,11 @@
 
                     cell.setAttribute('aria-label', `${monthNames[month]} ${day}, ${year} — ${holidayLabels.join(', ')}`);
 
-                    const holidayIndices = activeHolidays.map(({ index }) => index);
                     const activateHolidayCell = (e) => {
                         e.stopPropagation();
                         const alreadyOpen = cell.classList.contains('tooltip-open');
                         dismissOpenTooltips();
                         if (!alreadyOpen) cell.classList.add('tooltip-open');
-                        highlightSidebarHolidays(holidayIndices);
                     };
                     cell.addEventListener('click', activateHolidayCell);
                     cell.addEventListener('keydown', (e) => {
@@ -2508,7 +2480,6 @@
                 const li = document.createElement('li');
                 li.className = `holiday-item${dynamicClass ? ' ' + dynamicClass : ''}`;
                 li.setAttribute('role', 'listitem');
-                li.dataset.holidayIndex = String(index);
 
                 if (isLangToggling) {
                     li.classList.add('animate-in');
@@ -2866,9 +2837,9 @@
                 calClone.querySelectorAll('#prev-btn, #next-btn, #today-btn').forEach(el => el.remove());
                 sideClone.querySelectorAll('#mobile-sidebar-lang-toggle').forEach(el => el.remove());
 
-                // Strip animation & highlight classes so cloned holiday items never restart at opacity: 0
+                // Strip animation classes so cloned holiday items never restart at opacity: 0
                 sideClone.querySelectorAll('.holiday-item').forEach(el => {
-                    el.classList.remove('animate-in', 'highlight-focus');
+                    el.classList.remove('animate-in');
                     el.style.animation = 'none';
                     el.style.animationDelay = '';
                 });
